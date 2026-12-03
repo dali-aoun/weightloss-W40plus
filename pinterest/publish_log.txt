@@ -4884,3 +4884,22 @@
 [2026-11-25 00:23 UTC]     → VIDEO PIN OK (media_id=4064585881671839616)
 [2026-11-25 00:23 UTC]   [3] OK VIDEO/STANDARD [Metabolism Boosting Drinks Women Over 40]
 [2026-11-25 00:23 UTC] === Done: 3 published | 0 errors ===
+[2026-12-03 17:50 UTC] UTC 17h50 → next slot: 08h
+[2026-12-03 17:50 UTC] === Pinterest Publisher 2026-12-03 08h (6 pins/day mode) ===
+[2026-12-03 17:50 UTC]   [1] OK [Weight Loss Transformation]: The Transformation That Starts Not With a Diet â€”
+[2026-12-03 17:50 UTC]   [2] OK [Hormonal Belly Fat Tips]: The Belly Fat That Won't Budge After 40 Isn't Abou
+[2026-12-03 17:50 UTC]   [3] VIDEO PIN [Menopause Weight Loss Tips]
+[2026-12-03 17:50 UTC]     → searching Pexels video (real person): 'woman preparing morning coffee kitchen'
+[2026-12-03 17:50 UTC]     → downloading Pexels video...
+[2026-12-03 17:50 UTC]     → downloaded 19408KB
+[2026-12-03 17:50 UTC]     → voiceover: Your cortisol peaks in the first 30 minutes after you wake u...
+[2026-12-03 17:51 UTC]     → voiceover OK: 82KB
+[2026-12-03 17:51 UTC]     → ffmpeg 3-track OK: 12.3MB
+[2026-12-03 17:51 UTC]     → using mixed video (voiceover + music)
+[2026-12-03 17:51 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-03 17:51 UTC]     → uploading video (media_id=4089892193916030592, url=yes)…
+[2026-12-03 17:51 UTC]     → waiting for Pinterest to process video…
+[2026-12-03 17:53 UTC]   video processing timed out after 150s
+[2026-12-03 17:53 UTC]     → video fallback → standard pin
+[2026-12-03 17:53 UTC]   [3] OK VIDEO/STANDARD [Menopause Weight Loss Tips]
+[2026-12-03 17:53 UTC] === Done: 3 published | 0 errors ===
