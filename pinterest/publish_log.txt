@@ -4939,3 +4939,22 @@
 [2026-12-04 23:00 UTC]     → VIDEO PIN OK (media_id=4093411587929704192)
 [2026-12-04 23:00 UTC]   [3] OK VIDEO/STANDARD [Anti-Inflammatory Diet Tips]
 [2026-12-04 23:00 UTC] === Done: 3 published | 0 errors ===
+[2026-12-05 16:01 UTC] UTC 16h01 → next slot: 08h
+[2026-12-05 16:01 UTC] === Pinterest Publisher 2026-12-05 08h (6 pins/day mode) ===
+[2026-12-05 16:01 UTC]   [1] OK [Natural Supplements & Wellness]: Women Are Canceling Gym Memberships After Finding 
+[2026-12-05 16:01 UTC]   [2] OK [Motivation & Mindset]: She Quit Dieting at 48 and Finally Lost the Weight
+[2026-12-05 16:01 UTC]   [3] VIDEO PIN [Energy Boosters for Women 40+]
+[2026-12-05 16:01 UTC]     → searching Pexels video (real person): 'fitness woman healthy lifestyle morning'
+[2026-12-05 16:01 UTC]     → downloading Pexels video...
+[2026-12-05 16:01 UTC]     → downloaded 6347KB
+[2026-12-05 16:01 UTC]     → voiceover: Women over 40 who lost belly fat without dieting have one th...
+[2026-12-05 16:01 UTC]     → voiceover OK: 61KB
+[2026-12-05 16:02 UTC]     → ffmpeg 3-track OK: 4.5MB
+[2026-12-05 16:02 UTC]     → using mixed video (voiceover + music)
+[2026-12-05 16:02 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-05 16:02 UTC]     → uploading video (media_id=4095470200315635328, url=yes)…
+[2026-12-05 16:02 UTC]     → waiting for Pinterest to process video…
+[2026-12-05 16:04 UTC]   video processing timed out after 150s
+[2026-12-05 16:04 UTC]     → video fallback → standard pin
+[2026-12-05 16:04 UTC]   [3] OK VIDEO/STANDARD [Energy Boosters for Women 40+]
+[2026-12-05 16:04 UTC] === Done: 3 published | 0 errors ===
