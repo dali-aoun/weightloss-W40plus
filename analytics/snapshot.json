@@ -2,39 +2,19 @@
   "pinterest_account_analytics": {
     "all": {
       "summary_metrics": {
-        "SAVE": 18,
-        "PIN_CLICK": 524,
-        "IMPRESSION": 15755,
-        "OUTBOUND_CLICK": 6
+        "IMPRESSION": 15041,
+        "SAVE": 15,
+        "PIN_CLICK": 490,
+        "OUTBOUND_CLICK": 5
       },
       "daily_metrics": [
-        {
-          "date": "2026-11-09",
-          "data_status": "READY",
-          "metrics": {
-            "SAVE": 4,
-            "PIN_CLICK": 28,
-            "IMPRESSION": 514,
-            "OUTBOUND_CLICK": 1
-          }
-        },
-        {
-          "date": "2026-11-10",
-          "data_status": "READY",
-          "metrics": {
-            "SAVE": 1,
-            "PIN_CLICK": 22,
-            "IMPRESSION": 675,
-            "OUTBOUND_CLICK": 0
-          }
-        },
         {
           "date": "2026-11-11",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 653,
             "SAVE": 0,
             "PIN_CLICK": 31,
-            "IMPRESSION": 653,
             "OUTBOUND_CLICK": 1
           }
         },
@@ -42,9 +22,9 @@
           "date": "2026-11-12",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 686,
             "SAVE": 1,
             "PIN_CLICK": 19,
-            "IMPRESSION": 686,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -52,9 +32,9 @@
           "date": "2026-11-13",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 657,
             "SAVE": 1,
             "PIN_CLICK": 24,
-            "IMPRESSION": 657,
             "OUTBOUND_CLICK": 1
           }
         },
@@ -62,9 +42,9 @@
           "date": "2026-11-14",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 628,
             "SAVE": 2,
             "PIN_CLICK": 15,
-            "IMPRESSION": 628,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -72,9 +52,9 @@
           "date": "2026-11-15",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 467,
             "SAVE": 1,
             "PIN_CLICK": 20,
-            "IMPRESSION": 467,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -82,9 +62,9 @@
           "date": "2026-11-16",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 705,
             "SAVE": 1,
             "PIN_CLICK": 26,
-            "IMPRESSION": 705,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -92,9 +72,9 @@
           "date": "2026-11-17",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 645,
             "SAVE": 1,
             "PIN_CLICK": 14,
-            "IMPRESSION": 645,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -102,9 +82,9 @@
           "date": "2026-11-18",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 628,
             "SAVE": 0,
             "PIN_CLICK": 23,
-            "IMPRESSION": 628,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -112,9 +92,9 @@
           "date": "2026-11-19",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 644,
             "SAVE": 1,
             "PIN_CLICK": 23,
-            "IMPRESSION": 644,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -122,9 +102,9 @@
           "date": "2026-11-20",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 564,
             "SAVE": 0,
             "PIN_CLICK": 12,
-            "IMPRESSION": 564,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -132,9 +112,9 @@
           "date": "2026-11-21",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 467,
             "SAVE": 0,
             "PIN_CLICK": 18,
-            "IMPRESSION": 467,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -142,9 +122,9 @@
           "date": "2026-11-22",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 321,
             "SAVE": 0,
             "PIN_CLICK": 6,
-            "IMPRESSION": 321,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -152,9 +132,9 @@
           "date": "2026-11-23",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 622,
             "SAVE": 1,
             "PIN_CLICK": 16,
-            "IMPRESSION": 622,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -162,9 +142,9 @@
           "date": "2026-11-24",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 566,
             "SAVE": 0,
             "PIN_CLICK": 13,
-            "IMPRESSION": 566,
             "OUTBOUND_CLICK": 1
           }
         },
@@ -172,9 +152,9 @@
           "date": "2026-11-25",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 711,
             "SAVE": 0,
             "PIN_CLICK": 29,
-            "IMPRESSION": 711,
             "OUTBOUND_CLICK": 1
           }
         },
@@ -182,9 +162,9 @@
           "date": "2026-11-26",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 582,
             "SAVE": 1,
             "PIN_CLICK": 13,
-            "IMPRESSION": 582,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -192,9 +172,9 @@
           "date": "2026-11-27",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 593,
             "SAVE": 0,
             "PIN_CLICK": 9,
-            "IMPRESSION": 593,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -202,9 +182,9 @@
           "date": "2026-11-28",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 367,
             "SAVE": 0,
             "PIN_CLICK": 15,
-            "IMPRESSION": 367,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -212,9 +192,9 @@
           "date": "2026-11-29",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 339,
             "SAVE": 2,
             "PIN_CLICK": 10,
-            "IMPRESSION": 339,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -222,9 +202,9 @@
           "date": "2026-11-30",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 536,
             "SAVE": 0,
             "PIN_CLICK": 24,
-            "IMPRESSION": 536,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -232,9 +212,9 @@
           "date": "2026-12-01",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 503,
             "SAVE": 1,
             "PIN_CLICK": 16,
-            "IMPRESSION": 503,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -242,9 +222,9 @@
           "date": "2026-12-02",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 560,
             "SAVE": 0,
             "PIN_CLICK": 17,
-            "IMPRESSION": 560,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -252,9 +232,9 @@
           "date": "2026-12-03",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 531,
             "SAVE": 0,
             "PIN_CLICK": 16,
-            "IMPRESSION": 531,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -262,9 +242,9 @@
           "date": "2026-12-04",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 513,
             "SAVE": 0,
             "PIN_CLICK": 25,
-            "IMPRESSION": 513,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -272,9 +252,9 @@
           "date": "2026-12-05",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 386,
             "SAVE": 0,
             "PIN_CLICK": 13,
-            "IMPRESSION": 386,
             "OUTBOUND_CLICK": 0
           }
         },
@@ -282,9 +262,9 @@
           "date": "2026-12-06",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 226,
             "SAVE": 0,
             "PIN_CLICK": 13,
-            "IMPRESSION": 226,
             "OUTBOUND_CLICK": 1
           }
         },
@@ -292,14 +272,24 @@
           "date": "2026-12-07",
           "data_status": "READY",
           "metrics": {
+            "IMPRESSION": 466,
             "SAVE": 0,
             "PIN_CLICK": 14,
-            "IMPRESSION": 466,
             "OUTBOUND_CLICK": 0
           }
         },
         {
           "date": "2026-12-08",
+          "data_status": "READY",
+          "metrics": {
+            "IMPRESSION": 475,
+            "SAVE": 2,
+            "PIN_CLICK": 16,
+            "OUTBOUND_CLICK": 0
+          }
+        },
+        {
+          "date": "2026-12-09",
           "data_status": "PROCESSING",
           "metrics": {
             "IMPRESSION": 0.0,
@@ -309,7 +299,17 @@
           }
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
+          "data_status": "PROCESSING",
+          "metrics": {
+            "IMPRESSION": 0.0,
+            "OUTBOUND_CLICK": 0.0,
+            "PIN_CLICK": 0.0,
+            "SAVE": 0.0
+          }
+        },
+        {
+          "date": "2026-12-11",
           "data_status": "PROCESSING",
           "metrics": {
             "IMPRESSION": 0.0,
@@ -322,10 +322,10 @@
     }
   },
   "pinterest_summary": {
-    "SAVE": 18,
-    "PIN_CLICK": 524,
-    "IMPRESSION": 15755,
-    "OUTBOUND_CLICK": 6
+    "IMPRESSION": 15041,
+    "SAVE": 15,
+    "PIN_CLICK": 490,
+    "OUTBOUND_CLICK": 5
   },
   "pinterest_boards": [
     {
@@ -336,7 +336,7 @@
     {
       "id": "1029635602248341068",
       "name": "Before and After Transformations",
-      "pin_count": 136
+      "pin_count": 137
     },
     {
       "id": "1029635602248460175",
@@ -356,22 +356,22 @@
     {
       "id": "1029635602248341069",
       "name": "Energy Boosters for Women 40+",
-      "pin_count": 116
+      "pin_count": 117
     },
     {
       "id": "1029635602248341061",
       "name": "Fat Burning Foods & Drinks",
-      "pin_count": 114
+      "pin_count": 115
     },
     {
       "id": "1029635602248341064",
       "name": "High Protein Meals for Women",
-      "pin_count": 110
+      "pin_count": 111
     },
     {
       "id": "1029635602248341055",
       "name": "Hormonal Belly Fat Tips",
-      "pin_count": 176
+      "pin_count": 177
     },
     {
       "id": "1029635602248462146",
@@ -386,7 +386,7 @@
     {
       "id": "1029635602248341065",
       "name": "Menopause Weight Loss Tips",
-      "pin_count": 146
+      "pin_count": 147
     },
     {
       "id": "1029635602248341060",
@@ -396,7 +396,7 @@
     {
       "id": "1029635602246765608",
       "name": "Metabolism Boosting Drinks Women Over 40",
-      "pin_count": 110
+      "pin_count": 111
     },
     {
       "id": "1029635602248462145",
@@ -416,21 +416,21 @@
     {
       "id": "1029635602248341071",
       "name": "Motivation & Mindset",
-      "pin_count": 146
+      "pin_count": 147
     },
     {
       "id": "1029635602248341070",
       "name": "Natural Supplements & Wellness",
-      "pin_count": 138
+      "pin_count": 139
     }
   ],
   "pinterest_boards_count": 19,
   "instagram_account": {
-    "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 27-Oct-26 03:49:13 PDT. The current time is Wednesday, 09-Dec-26 15:01:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdFONE5M0J-Xmg5ijhB6P3g\"}}"
+    "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 27-Oct-26 03:49:13 PDT. The current time is Thursday, 10-Dec-26 17:00:45 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AqdRhgEoQGB0qzwa6h58VeP\"}}"
   },
   "instagram_reach_14d": [],
   "instagram_profile_views_14d": [],
   "instagram_website_clicks_14d": [],
   "instagram_interactions_14d": [],
-  "generated_at": "2026-12-09T23:01:39.990291+00:00"
+  "generated_at": "2026-12-11T01:00:45.758021+00:00"
 }
