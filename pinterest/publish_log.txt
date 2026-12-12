@@ -5139,3 +5139,21 @@
 [2026-12-11 07:58 UTC]     → VIDEO PIN OK (media_id=4111886787105339904)
 [2026-12-11 07:58 UTC]   [3] OK VIDEO/STANDARD [Weight Loss for Women Over 40]
 [2026-12-11 07:58 UTC] === Done: 3 published | 0 errors ===
+[2026-12-12 00:02 UTC] UTC 0h02 → next slot: 08h
+[2026-12-12 00:02 UTC] === Pinterest Publisher 2026-12-12 08h (6 pins/day mode) ===
+[2026-12-12 00:02 UTC]   [1] OK [Metabolism Boost After 40]: What Slows Your Metabolism After 40 (and the Exact
+[2026-12-12 00:02 UTC]   [2] OK [Java Burn Coffee Ritual Recipes]: The Java Burn Coffee Ritual: What It Is, How It Wo
+[2026-12-12 00:02 UTC]   [3] VIDEO PIN [Anti-Inflammatory Diet Tips]
+[2026-12-12 00:02 UTC]     → searching Pexels video (real person): 'woman running outdoor exercise'
+[2026-12-12 00:02 UTC]     → downloading Pexels video...
+[2026-12-12 00:02 UTC]     → downloaded 3774KB
+[2026-12-12 00:02 UTC]     → voiceover: Your morning coffee is spiking cortisol. That cortisol is st...
+[2026-12-12 00:03 UTC]     → voiceover OK: 81KB
+[2026-12-12 00:03 UTC]     → ffmpeg 3-track OK: 3.1MB
+[2026-12-12 00:03 UTC]     → using mixed video (voiceover + music)
+[2026-12-12 00:03 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-12 00:03 UTC]     → uploading video (media_id=4113833329299541184, url=yes)…
+[2026-12-12 00:03 UTC]     → waiting for Pinterest to process video…
+[2026-12-12 00:04 UTC]     → VIDEO PIN OK (media_id=4113833329299541184)
+[2026-12-12 00:04 UTC]   [3] OK VIDEO/STANDARD [Anti-Inflammatory Diet Tips]
+[2026-12-12 00:04 UTC] === Done: 3 published | 0 errors ===
