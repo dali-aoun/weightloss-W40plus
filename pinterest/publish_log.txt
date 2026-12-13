@@ -5176,3 +5176,21 @@
 [2026-12-12 08:04 UTC]   [3] OK VIDEO/STANDARD [Energy Boosters for Women 40+]
 [2026-12-12 08:04 UTC] === Done: 3 published | 0 errors ===
 [2026-12-12 22:52 UTC] Both slots for 2026-12-12 already published — skip
+[2026-12-13 06:13 UTC] UTC 6h13 → next slot: 08h
+[2026-12-13 06:13 UTC] === Pinterest Publisher 2026-12-13 08h (6 pins/day mode) ===
+[2026-12-13 06:13 UTC]   [1] OK [Weight Loss Tips for Women Over 40]: The Weight Loss Shortcut That Actually Makes Sense
+[2026-12-13 06:14 UTC]   [2] OK [Fat Burning Foods & Drinks]: Add This to Your Coffee, Set a Timer, and See What
+[2026-12-13 06:14 UTC]   [3] VIDEO PIN [High Protein Meals for Women]
+[2026-12-13 06:14 UTC]     → searching Pexels video (real person): 'mature woman morning routine coffee'
+[2026-12-13 06:14 UTC]     → downloading Pexels video...
+[2026-12-13 06:14 UTC]     → downloaded 2846KB
+[2026-12-13 06:14 UTC]     → voiceover: Stop cutting calories. Start fixing your morning coffee. One...
+[2026-12-13 06:14 UTC]     → voiceover OK: 82KB
+[2026-12-13 06:14 UTC]     → ffmpeg 3-track OK: 2.3MB
+[2026-12-13 06:14 UTC]     → using mixed video (voiceover + music)
+[2026-12-13 06:14 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-13 06:14 UTC]     → uploading video (media_id=4117479584566808384, url=yes)…
+[2026-12-13 06:14 UTC]     → waiting for Pinterest to process video…
+[2026-12-13 06:15 UTC]     → VIDEO PIN OK (media_id=4117479584566808384)
+[2026-12-13 06:15 UTC]   [3] OK VIDEO/STANDARD [High Protein Meals for Women]
+[2026-12-13 06:15 UTC] === Done: 3 published | 0 errors ===
