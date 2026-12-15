@@ -5230,3 +5230,21 @@
 [2026-12-14 06:06 UTC]     → VIDEO PIN OK (media_id=4120360470422072321)
 [2026-12-14 06:06 UTC]   [3] OK VIDEO/STANDARD [Menopause Weight Loss Tips]
 [2026-12-14 06:06 UTC] === Done: 3 published | 0 errors ===
+[2026-12-15 03:03 UTC] UTC 3h03 → next slot: 08h
+[2026-12-15 03:03 UTC] === Pinterest Publisher 2026-12-15 08h (6 pins/day mode) ===
+[2026-12-15 03:03 UTC]   [1] OK [Morning Coffee Metabolism Tips for Women 40+]: Nutritionist Says: Do This to Your Coffee Before 9
+[2026-12-15 03:03 UTC]   [2] OK [Morning Routines for Weight Loss]: Most Women Skip This Step in the Morning â€” No Wo
+[2026-12-15 03:03 UTC]   [3] VIDEO PIN [Weight Loss for Women Over 40]
+[2026-12-15 03:03 UTC]     → searching Pexels video (real person): 'woman running outdoor exercise'
+[2026-12-15 03:03 UTC]     → downloading Pexels video...
+[2026-12-15 03:03 UTC]     → downloaded 3774KB
+[2026-12-15 03:03 UTC]     → voiceover: 47,000 women are using this morning coffee ritual to lose ho...
+[2026-12-15 03:03 UTC]     → voiceover OK: 94KB
+[2026-12-15 03:03 UTC]     → ffmpeg 3-track OK: 3.1MB
+[2026-12-15 03:03 UTC]     → using mixed video (voiceover + music)
+[2026-12-15 03:03 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-15 03:03 UTC]     → uploading video (media_id=4122893964222337856, url=yes)…
+[2026-12-15 03:03 UTC]     → waiting for Pinterest to process video…
+[2026-12-15 03:05 UTC]     → VIDEO PIN OK (media_id=4122893964222337856)
+[2026-12-15 03:05 UTC]   [3] OK VIDEO/STANDARD [Weight Loss for Women Over 40]
+[2026-12-15 03:05 UTC] === Done: 3 published | 0 errors ===
