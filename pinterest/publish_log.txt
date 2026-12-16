@@ -5285,3 +5285,22 @@
 [2026-12-16 02:47 UTC]     → VIDEO PIN OK (media_id=4125755709453656128)
 [2026-12-16 02:47 UTC]   [3] OK VIDEO/STANDARD [Energy Boosters for Women 40+]
 [2026-12-16 02:47 UTC] === Done: 3 published | 0 errors ===
+[2026-12-16 07:37 UTC] UTC 7h37 → next slot: 17h
+[2026-12-16 07:37 UTC] === Pinterest Publisher 2026-12-16 17h (6 pins/day mode) ===
+[2026-12-16 07:37 UTC]   [1] OK [Weight Loss Tips for Women Over 40]: If You're Over 40 and Struggling, You Need to See 
+[2026-12-16 07:37 UTC]   [2] OK [Fat Burning Foods & Drinks]: She Drank This Instead of Her Usual Coffee â€” And
+[2026-12-16 07:37 UTC]   [3] VIDEO PIN [High Protein Meals for Women]
+[2026-12-16 07:37 UTC]     → searching Pexels video (real person): 'woman preparing morning coffee kitchen'
+[2026-12-16 07:37 UTC]     → downloading Pexels video...
+[2026-12-16 07:37 UTC]     → downloaded 8261KB
+[2026-12-16 07:37 UTC]     → voiceover: Before this coffee ritual she was stuck at the same weight f...
+[2026-12-16 07:37 UTC]     → voiceover OK: 75KB
+[2026-12-16 07:38 UTC]     → ffmpeg 3-track OK: 6.8MB
+[2026-12-16 07:38 UTC]     → using mixed video (voiceover + music)
+[2026-12-16 07:38 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-16 07:38 UTC]     → uploading video (media_id=4126345747497639872, url=yes)…
+[2026-12-16 07:38 UTC]     → waiting for Pinterest to process video…
+[2026-12-16 07:40 UTC]   video processing timed out after 150s
+[2026-12-16 07:40 UTC]     → video fallback → standard pin
+[2026-12-16 07:40 UTC]   [3] OK VIDEO/STANDARD [High Protein Meals for Women]
+[2026-12-16 07:40 UTC] === Done: 3 published | 0 errors ===
