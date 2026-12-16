@@ -5304,3 +5304,4 @@
 [2026-12-16 07:40 UTC]     → video fallback → standard pin
 [2026-12-16 07:40 UTC]   [3] OK VIDEO/STANDARD [High Protein Meals for Women]
 [2026-12-16 07:40 UTC] === Done: 3 published | 0 errors ===
+[2026-12-16 17:43 UTC] Both slots for 2026-12-16 already published — skip
