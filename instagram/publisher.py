@@ -5,7 +5,7 @@ PST: 8h matin / 12h midi / 18h soir  (UTC: 16h / 20h / 02h)
 Reels: Pexels video (blurred bg) + recipe card overlay (Pillow) + voiceover + music
 """
 
-import os, sys, json, time, random, requests, traceback, subprocess, tempfile
+import os, sys, json, time, random, requests, traceback, subprocess, tempfile, shutil
 from datetime import datetime, timezone, timedelta
 
 IG_USER_ID  = os.environ.get("INSTAGRAM_USER_ID", "27645316161821605")
@@ -679,10 +679,8 @@ def merge_video_voiceover_music(video_path, voiceover_path, music_path, output_p
 
 def upload_to_host(file_path):
     hosters = [
+        ("github reels-cdn",   _upload_github),
         ("uguu.se",            _upload_uguu),
-        ("0x0.st",             _upload_0x0),
-        ("oshi.at",            _upload_oshi),
-        ("litterbox.catbox.moe", _upload_litterbox),
         ("tmpfiles.org",       _upload_tmpfiles),
     ]
     for name, fn in hosters:
@@ -693,6 +691,26 @@ def upload_to_host(file_path):
             return url
         log(f"  {name} echec, essai suivant...")
     return None
+
+
+def _upload_github(file_path):
+    token = os.environ.get("GITHUB_TOKEN", "")
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if not token or not repo:
+        log("  github: GITHUB_TOKEN/GITHUB_REPOSITORY manquant")
+        return None
+    name = f"reel_{int(time.time())}.mp4"
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            shutil.copyfile(file_path, os.path.join(d, name))
+            git = ["git", "-C", d, "-c", "user.name=reels-bot", "-c", "user.email=bot@noreply.github.com"]
+            for args in (["init", "-q", "-b", "reels-cdn"], ["add", name], ["commit", "-q", "-m", name],
+                         ["push", "-q", "-f", f"https://x-access-token:{token}@github.com/{repo}.git", "reels-cdn"]):
+                subprocess.run(git + args, check=True, capture_output=True, timeout=120)
+        return f"https://raw.githubusercontent.com/{repo}/reels-cdn/{name}"
+    except Exception as e:
+        log(f"  github exception: {type(e).__name__}")
+        return None
 
 
 def _upload_0x0(file_path):

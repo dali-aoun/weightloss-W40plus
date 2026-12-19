@@ -33,6 +33,7 @@ jobs:
           sudo apt-get install -y ffmpeg
       - name: Publish
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LONG_LIVED_TOKEN: ${{ secrets.LONG_LIVED_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
