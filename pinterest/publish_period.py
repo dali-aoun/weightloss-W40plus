@@ -23,7 +23,7 @@ REPO_RAW = "https://raw.githubusercontent.com/dali-aoun/weightloss-W40plus/refs/
 
 LINK_POOL = [
     "https://coffee.thehappy-healthy-life.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=organic",
-    "https://coffee.thehappy-healthy-life.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=cortisol",
+    "https://coffee.thehappy-healthy-life.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=habits",
     "https://coffee.thehappy-healthy-life.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=menopause",
     "https://coffee.thehappy-healthy-life.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=morningritual",
 ]
@@ -63,18 +63,18 @@ PEXELS_VIDEO_QUERIES = [
 ]
 
 VOICEOVER_SCRIPTS = [
-    "She added one tasteless powder to her morning coffee. 21 days later she fit into jeans she hadn't worn in 6 years. Free guide at coffee.thehappy-healthy-life.com",
-    "Your morning coffee is spiking cortisol. That cortisol is storing belly fat. This one addition blocks that response. Get the free ritual at coffee.thehappy-healthy-life.com",
-    "Women over 40 who lost belly fat without dieting have one thing in common. They changed what they add to their morning coffee. Free plan in bio.",
-    "Stop cutting calories. Start fixing your morning coffee. One addition activates fat burning in the metabolic window every morning. Free guide at coffee.thehappy-healthy-life.com",
-    "She was 52 and hadn't lost a pound in 3 years. Then she found this morning coffee ritual. 28 days. 19 pounds. Free guide at coffee.thehappy-healthy-life.com",
-    "The reason belly fat after 40 is different. Your estrogen dropped. Your cortisol rose. Your morning coffee is amplifying it. This addition stops that. Free in bio.",
-    "47,000 women are using this morning coffee ritual to lose hormonal belly fat. No gym. No diet. Just your coffee, done right. Free guide at coffee.thehappy-healthy-life.com",
-    "What if you could eat normally, skip the gym, and still lose belly fat after 40. Add this to your morning coffee. 21 days. Free plan at coffee.thehappy-healthy-life.com",
-    "I'm 51. I stopped dieting in March. I added this to my coffee every morning instead. By June my doctor asked what I changed. Free ritual in bio.",
-    "Before this coffee ritual she was stuck at the same weight for 2 years. After 3 weeks she was down 12 pounds. One thing added to her morning cup. Free plan in bio.",
-    "Not a diet. Not a supplement. One tasteless addition to the coffee you already drink. Women over 40 are calling it the only thing that finally worked. Free in bio.",
-    "Your cortisol peaks in the first 30 minutes after you wake up. Adding this to your coffee during that window changes everything that happens to your belly fat that day. Free at coffee.thehappy-healthy-life.com",
+    "Protein at breakfast is one of the easiest habits to start. Greek yogurt, eggs or cottage cheese. Free morning routine guide at coffee.thehappy-healthy-life.com",
+    "A ten minute walk after dinner. No gym. Easy to repeat every day. Free morning routine guide at coffee.thehappy-healthy-life.com",
+    "Plan tomorrow's breakfast tonight. Less decision making in the morning. Free guide at coffee.thehappy-healthy-life.com",
+    "You do not need a perfect routine after forty. You need one you can repeat. Pick one small habit and start. Free guide at coffee.thehappy-healthy-life.com",
+    "Sleep is part of your routine too. Try a steady bedtime for one week. Free guide at coffee.thehappy-healthy-life.com",
+    "One glass of water before your coffee. Ten seconds, easy to stack on your morning. Free guide at coffee.thehappy-healthy-life.com",
+    "Strength training twice a week helps maintain muscle as we age. Start gently and ask your doctor. Free guide at coffee.thehappy-healthy-life.com",
+    "Half the sweetener, same coffee. Small swaps repeated daily add up. Free guide at coffee.thehappy-healthy-life.com",
+    "Progress is not a straight line. Missed a day? Start again tomorrow morning. Free guide at coffee.thehappy-healthy-life.com",
+    "Batch cook one protein on Sunday and weekday meals get easier. Free guide at coffee.thehappy-healthy-life.com",
+    "Talk to your doctor before any supplement. Habits like sleep, protein and walking come first. Free guide at coffee.thehappy-healthy-life.com",
+    "A simple morning routine: water, protein, coffee and a short walk. About twenty minutes. Free guide at coffee.thehappy-healthy-life.com",
 ]
 
 
