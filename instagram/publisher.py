@@ -5,7 +5,7 @@ PST: 8h matin / 12h midi / 18h soir  (UTC: 16h / 20h / 02h)
 Reels: Pexels video (blurred bg) + recipe card overlay (Pillow) + voiceover + music
 """
 
-import os, sys, json, time, random, requests, traceback, subprocess, tempfile, shutil
+import os, sys, json, time, random, requests, traceback, subprocess, tempfile
 from datetime import datetime, timezone, timedelta
 
 IG_USER_ID  = os.environ.get("INSTAGRAM_USER_ID", "27645316161821605")
@@ -860,7 +860,7 @@ def build_reel_url(pexels_video_url_str, music_idx, vo_idx, recipe=None, text_ov
                     vo_path if vo_ok else None,
                     audio_path, output_path
                 ):
-                    return _keep_file(output_path)
+                    return upload_to_host(output_path)
                 log("  Recipe card merge echec — fallback standard")
 
         # Fallback: standard text overlay
@@ -872,14 +872,7 @@ def build_reel_url(pexels_video_url_str, music_idx, vo_idx, recipe=None, text_ov
             if not merge_video_audio(video_path, audio_path, output_path):
                 return None
 
-        return _keep_file(output_path)
-
-
-def _keep_file(path):
-    fd, dest = tempfile.mkstemp(suffix=".mp4")
-    os.close(fd)
-    shutil.copyfile(path, dest)
-    return dest
+        return upload_to_host(output_path)
 
 
 def ig_create_image(image_url, caption):
@@ -888,25 +881,13 @@ def ig_create_image(image_url, caption):
     return r.status_code, r.json()
 
 
-def ig_create_reel(video_path, caption):
+def ig_create_reel(video_url, caption):
     data = {
-        "media_type": "REELS", "upload_type": "resumable",
+        "media_type": "REELS", "video_url": video_url,
         "caption": caption, "share_to_feed": "true", "access_token": IG_TOKEN,
     }
     r = requests.post(f"{BASE_URL}/{IG_USER_ID}/media", data=data, timeout=60)
-    resp = r.json()
-    if r.status_code not in (200, 201) or "id" not in resp:
-        return r.status_code, resp
-    upload_uri = resp.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v21.0/{resp['id']}"
-    size = os.path.getsize(video_path)
-    headers = {"Authorization": f"OAuth {IG_TOKEN}", "offset": "0", "file_size": str(size)}
-    with open(video_path, "rb") as f:
-        up = requests.post(upload_uri, headers=headers, data=f, timeout=300)
-    os.remove(video_path)
-    if up.status_code != 200:
-        log(f"  rupload erreur: {up.status_code} {up.text[:200]}")
-        return up.status_code, {"error": up.text[:200]}
-    return r.status_code, resp
+    return r.status_code, r.json()
 
 
 def ig_wait_ready(container_id, max_sec=360):
