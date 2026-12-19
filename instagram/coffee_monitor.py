@@ -19,20 +19,7 @@ KEYWORD      = "COFFEE"
 REPLIED_FILE = "instagram/coffee_replied.json"
 MAX_POSTS    = 20
 
-DM_TEXT = (
-    "Hey! ☕ Here's your free Java Burn morning ritual as promised!\n\n"
-    "Watch this short 2-min video made for women 40+:\n"
-    "-> coffee.thehappy-healthy-life.com\n\n"
-    "It explains exactly why cortisol blocks weight loss after 40 "
-    "and the specific coffee ritual that resets it in 21 days.\n\n"
-    "Limited-time offer inside \U0001f4ab"
-)
-
-PUBLIC_REPLY_TEXT = (
-    "Done! ☕ Here's the link:\n"
-    "-> coffee.thehappy-healthy-life.com\n\n"
-    "Short 2-min video made for women 40+ \U0001f525"
-)
+from content import DM_TEXT, PUBLIC_REPLY_TEXT  # noqa: E402
 
 
 def log(msg):
