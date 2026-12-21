@@ -5470,3 +5470,22 @@
 [2026-12-21 16:32 UTC]     → VIDEO PIN OK (media_id=4141913051580988800)
 [2026-12-21 16:32 UTC]   [3] OK VIDEO/STANDARD [Weight Loss for Women Over 40]
 [2026-12-21 16:32 UTC] === Done: 3 published | 0 errors ===
+[2026-12-21 22:50 UTC] UTC 22h50 → next slot: 17h
+[2026-12-21 22:50 UTC] === Pinterest Publisher 2026-12-21 17h (6 pins/day mode) ===
+[2026-12-21 22:50 UTC]   [1] OK [Metabolism Boost After 40]: Evening Wind-Down Routine: Tea, Stretch, Phone Awa
+[2026-12-21 22:50 UTC]   [2] OK [Java Burn Coffee Ritual Recipes]: A Simple Weekly Habit Check-In
+[2026-12-21 22:50 UTC]   [3] VIDEO PIN [Anti-Inflammatory Diet Tips]
+[2026-12-21 22:50 UTC]     → searching Pexels video (real person): 'fitness woman healthy lifestyle morning'
+[2026-12-21 22:50 UTC]     → downloading Pexels video...
+[2026-12-21 22:50 UTC]     → downloaded 6347KB
+[2026-12-21 22:50 UTC]     → voiceover: Half the sweetener, same coffee. Small swaps repeated daily ...
+[2026-12-21 22:50 UTC]     → voiceover OK: 58KB
+[2026-12-21 22:50 UTC]     → ffmpeg 3-track OK: 4.5MB
+[2026-12-21 22:50 UTC]     → using mixed video (voiceover + music)
+[2026-12-21 22:50 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-21 22:50 UTC]     → uploading video (media_id=4142678639231709760, url=yes)…
+[2026-12-21 22:50 UTC]     → waiting for Pinterest to process video…
+[2026-12-21 22:53 UTC]   video processing timed out after 150s
+[2026-12-21 22:53 UTC]     → video fallback → standard pin
+[2026-12-21 22:53 UTC]   [3] OK VIDEO/STANDARD [Anti-Inflammatory Diet Tips]
+[2026-12-21 22:53 UTC] === Done: 3 published | 0 errors ===
