@@ -1,8 +1,8 @@
 {
   "image_idx": 60,
-  "reel_idx": 13,
+  "reel_idx": 14,
   "img_kw": 5,
-  "reel_kw": 2,
+  "reel_kw": 3,
   "published": [
     {
       "slot": "2026-06-19_10h",
@@ -3507,10 +3507,16 @@
       "type": "reel",
       "media_id": "18405810865167838",
       "at": "2026-12-21T04:22:46.356417+00:00"
+    },
+    {
+      "slot": "2026-12-21_11h_pst",
+      "type": "reel",
+      "media_id": "18156054244523113",
+      "at": "2026-12-21T11:36:46.301521+00:00"
     }
   ],
-  "music_idx": 2,
-  "vo_idx": 0,
-  "txt_idx": 0,
-  "recipe_idx": 7
+  "music_idx": 0,
+  "vo_idx": 1,
+  "txt_idx": 1,
+  "recipe_idx": 8
 }
