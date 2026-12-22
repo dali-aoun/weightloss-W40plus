@@ -5507,3 +5507,21 @@
 [2026-12-22 14:49 UTC]     → VIDEO PIN OK (media_id=4144605666471318208)
 [2026-12-22 14:49 UTC]   [3] OK VIDEO/STANDARD [Energy Boosters for Women 40+]
 [2026-12-22 14:49 UTC] === Done: 3 published | 0 errors ===
+[2026-12-22 21:14 UTC] UTC 21h14 → next slot: 17h
+[2026-12-22 21:14 UTC] === Pinterest Publisher 2026-12-22 17h (6 pins/day mode) ===
+[2026-12-22 21:14 UTC]   [1] OK [Weight Loss Tips for Women Over 40]: How to Build a Morning Routine You Can Actually Ke
+[2026-12-22 21:14 UTC]   [2] OK [Fat Burning Foods & Drinks]: Evening Wind-Down Routine: Tea, Stretch, Phone Awa
+[2026-12-22 21:14 UTC]   [3] VIDEO PIN [High Protein Meals for Women]
+[2026-12-22 21:14 UTC]     → searching Pexels video (real person): 'woman coffee cup smiling morning'
+[2026-12-22 21:14 UTC]     → downloading Pexels video...
+[2026-12-22 21:14 UTC]     → downloaded 5404KB
+[2026-12-22 21:14 UTC]     → voiceover: Batch cook one protein on Sunday and weekday meals get easie...
+[2026-12-22 21:14 UTC]     → voiceover OK: 52KB
+[2026-12-22 21:14 UTC]     → ffmpeg 3-track OK: 5.4MB
+[2026-12-22 21:14 UTC]     → using mixed video (voiceover + music)
+[2026-12-22 21:14 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-22 21:14 UTC]     → uploading video (media_id=4145384603048630336, url=yes)…
+[2026-12-22 21:14 UTC]     → waiting for Pinterest to process video…
+[2026-12-22 21:16 UTC]     → VIDEO PIN OK (media_id=4145384603048630336)
+[2026-12-22 21:16 UTC]   [3] OK VIDEO/STANDARD [High Protein Meals for Women]
+[2026-12-22 21:16 UTC] === Done: 3 published | 0 errors ===
