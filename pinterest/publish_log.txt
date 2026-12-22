@@ -5489,3 +5489,21 @@
 [2026-12-21 22:53 UTC]     → video fallback → standard pin
 [2026-12-21 22:53 UTC]   [3] OK VIDEO/STANDARD [Anti-Inflammatory Diet Tips]
 [2026-12-21 22:53 UTC] === Done: 3 published | 0 errors ===
+[2026-12-22 14:47 UTC] UTC 14h47 → next slot: 08h
+[2026-12-22 14:47 UTC] === Pinterest Publisher 2026-12-22 08h (6 pins/day mode) ===
+[2026-12-22 14:47 UTC]   [1] OK [Natural Supplements & Wellness]: How to Build a Morning Routine You Can Actually Ke
+[2026-12-22 14:47 UTC]   [2] OK [Motivation & Mindset]: A Simple Weekly Habit Check-In
+[2026-12-22 14:47 UTC]   [3] VIDEO PIN [Energy Boosters for Women 40+]
+[2026-12-22 14:47 UTC]     → searching Pexels video (real person): 'fitness woman healthy lifestyle morning'
+[2026-12-22 14:47 UTC]     → downloading Pexels video...
+[2026-12-22 14:47 UTC]     → downloaded 8195KB
+[2026-12-22 14:47 UTC]     → voiceover: Progress is not a straight line. Missed a day? Start again t...
+[2026-12-22 14:47 UTC]     → voiceover OK: 64KB
+[2026-12-22 14:47 UTC]     → ffmpeg 3-track OK: 5.2MB
+[2026-12-22 14:47 UTC]     → using mixed video (voiceover + music)
+[2026-12-22 14:47 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-22 14:47 UTC]     → uploading video (media_id=4144605666471318208, url=yes)…
+[2026-12-22 14:47 UTC]     → waiting for Pinterest to process video…
+[2026-12-22 14:49 UTC]     → VIDEO PIN OK (media_id=4144605666471318208)
+[2026-12-22 14:49 UTC]   [3] OK VIDEO/STANDARD [Energy Boosters for Women 40+]
+[2026-12-22 14:49 UTC] === Done: 3 published | 0 errors ===
