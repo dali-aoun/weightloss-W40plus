@@ -5525,3 +5525,22 @@
 [2026-12-22 21:16 UTC]     → VIDEO PIN OK (media_id=4145384603048630336)
 [2026-12-22 21:16 UTC]   [3] OK VIDEO/STANDARD [High Protein Meals for Women]
 [2026-12-22 21:16 UTC] === Done: 3 published | 0 errors ===
+[2026-12-23 15:04 UTC] UTC 15h04 → next slot: 08h
+[2026-12-23 15:04 UTC] === Pinterest Publisher 2026-12-23 08h (6 pins/day mode) ===
+[2026-12-23 15:04 UTC]   [1] OK [Before and After Transformations]: Gratitude and Calm: A 3-Minute Morning Habit
+[2026-12-23 15:05 UTC]   [2] OK [Weight Loss Meal Recipes for Women Over 40]: How to Build a Morning Routine You Can Actually Ke
+[2026-12-23 15:05 UTC]   [3] VIDEO PIN [Metabolism Boosting Drinks Women Over 40]
+[2026-12-23 15:05 UTC]     → searching Pexels video (real person): 'woman preparing morning coffee kitchen'
+[2026-12-23 15:05 UTC]     → downloading Pexels video...
+[2026-12-23 15:05 UTC]     → downloaded 19408KB
+[2026-12-23 15:05 UTC]     → voiceover: Talk to your doctor before any supplement. Habits like sleep...
+[2026-12-23 15:05 UTC]     → voiceover OK: 67KB
+[2026-12-23 15:05 UTC]     → ffmpeg 3-track OK: 12.3MB
+[2026-12-23 15:05 UTC]     → using mixed video (voiceover + music)
+[2026-12-23 15:05 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-23 15:05 UTC]     → uploading video (media_id=4147540192439921600, url=yes)…
+[2026-12-23 15:05 UTC]     → waiting for Pinterest to process video…
+[2026-12-23 15:08 UTC]   video processing timed out after 150s
+[2026-12-23 15:08 UTC]     → video fallback → standard pin
+[2026-12-23 15:08 UTC]   [3] OK VIDEO/STANDARD [Metabolism Boosting Drinks Women Over 40]
+[2026-12-23 15:08 UTC] === Done: 3 published | 0 errors ===
