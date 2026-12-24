@@ -5562,3 +5562,21 @@
 [2026-12-23 21:06 UTC]     → VIDEO PIN OK (media_id=4148263318233935744)
 [2026-12-23 21:06 UTC]   [3] OK VIDEO/STANDARD [Menopause Weight Loss Tips]
 [2026-12-23 21:06 UTC] === Done: 3 published | 0 errors ===
+[2026-12-24 14:34 UTC] UTC 14h34 → next slot: 08h
+[2026-12-24 14:34 UTC] === Pinterest Publisher 2026-12-24 08h (6 pins/day mode) ===
+[2026-12-24 14:34 UTC]   [1] OK [Morning Coffee Metabolism Tips for Women 40+]: Batch-Cook One Protein: Eggs, Chicken or Lentils
+[2026-12-24 14:34 UTC]   [2] OK [Morning Routines for Weight Loss]: Mindset Reset: Choose One Habit and Make It Easy
+[2026-12-24 14:34 UTC]   [3] VIDEO PIN [Weight Loss for Women Over 40]
+[2026-12-24 14:34 UTC]     → searching Pexels video (real person): 'woman yoga morning routine'
+[2026-12-24 14:34 UTC]     → downloading Pexels video...
+[2026-12-24 14:34 UTC]     → downloaded 8195KB
+[2026-12-24 14:34 UTC]     → voiceover: Protein at breakfast is one of the easiest habits to start. ...
+[2026-12-24 14:34 UTC]     → voiceover OK: 73KB
+[2026-12-24 14:34 UTC]     → ffmpeg 3-track OK: 5.2MB
+[2026-12-24 14:34 UTC]     → using mixed video (voiceover + music)
+[2026-12-24 14:34 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-24 14:34 UTC]     → uploading video (media_id=4150377024949355456, url=yes)…
+[2026-12-24 14:34 UTC]     → waiting for Pinterest to process video…
+[2026-12-24 14:35 UTC]     → VIDEO PIN OK (media_id=4150377024949355456)
+[2026-12-24 14:35 UTC]   [3] OK VIDEO/STANDARD [Weight Loss for Women Over 40]
+[2026-12-24 14:35 UTC] === Done: 3 published | 0 errors ===
