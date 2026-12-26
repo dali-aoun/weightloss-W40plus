@@ -5653,3 +5653,21 @@
 [2026-12-26 13:56 UTC]     → VIDEO PIN OK (media_id=4156096693898993792)
 [2026-12-26 13:56 UTC]   [3] OK VIDEO/STANDARD [Metabolism Boosting Drinks Women Over 40]
 [2026-12-26 13:56 UTC] === Done: 3 published | 0 errors ===
+[2026-12-26 19:55 UTC] UTC 19h55 → next slot: 17h
+[2026-12-26 19:55 UTC] === Pinterest Publisher 2026-12-26 17h (6 pins/day mode) ===
+[2026-12-26 19:55 UTC]   [1] OK [Weight Loss Transformation]: Batch-Cook One Protein: Eggs, Chicken or Lentils
+[2026-12-26 19:55 UTC]   [2] OK [Hormonal Belly Fat Tips]: Talk to Your Doctor Before Trying Any Supplement
+[2026-12-26 19:56 UTC]   [3] VIDEO PIN [Menopause Weight Loss Tips]
+[2026-12-26 19:56 UTC]     → searching Pexels video (real person): 'mature woman morning routine coffee'
+[2026-12-26 19:56 UTC]     → downloading Pexels video...
+[2026-12-26 19:56 UTC]     → downloaded 9494KB
+[2026-12-26 19:56 UTC]     → voiceover: One glass of water before your coffee. Ten seconds, easy to ...
+[2026-12-26 19:56 UTC]     → voiceover OK: 61KB
+[2026-12-26 19:56 UTC]     → ffmpeg 3-track OK: 6.9MB
+[2026-12-26 19:56 UTC]     → using mixed video (voiceover + music)
+[2026-12-26 19:56 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-26 19:56 UTC]     → uploading video (media_id=4156823021054417536, url=yes)…
+[2026-12-26 19:56 UTC]     → waiting for Pinterest to process video…
+[2026-12-26 19:58 UTC]     → VIDEO PIN OK (media_id=4156823021054417536)
+[2026-12-26 19:58 UTC]   [3] OK VIDEO/STANDARD [Menopause Weight Loss Tips]
+[2026-12-26 19:58 UTC] === Done: 3 published | 0 errors ===
