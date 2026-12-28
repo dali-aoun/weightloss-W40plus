@@ -2,304 +2,304 @@
   "pinterest_account_analytics": {
     "all": {
       "summary_metrics": {
-        "IMPRESSION": 12203,
-        "SAVE": 10,
-        "PIN_CLICK": 439,
-        "OUTBOUND_CLICK": 2
+        "OUTBOUND_CLICK": 2,
+        "IMPRESSION": 11883,
+        "PIN_CLICK": 440,
+        "SAVE": 10
       },
       "daily_metrics": [
-        {
-          "date": "2026-11-27",
-          "data_status": "READY",
-          "metrics": {
-            "IMPRESSION": 593,
-            "SAVE": 0,
-            "PIN_CLICK": 9,
-            "OUTBOUND_CLICK": 0
-          }
-        },
         {
           "date": "2026-11-28",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 367,
-            "SAVE": 0,
             "PIN_CLICK": 15,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-11-29",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 339,
-            "SAVE": 2,
             "PIN_CLICK": 10,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 2
           }
         },
         {
           "date": "2026-11-30",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 536,
-            "SAVE": 0,
             "PIN_CLICK": 24,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-01",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 503,
-            "SAVE": 1,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 1
           }
         },
         {
           "date": "2026-12-02",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 560,
-            "SAVE": 0,
             "PIN_CLICK": 17,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-03",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 531,
-            "SAVE": 0,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-04",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 513,
-            "SAVE": 0,
             "PIN_CLICK": 25,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-05",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 386,
-            "SAVE": 0,
             "PIN_CLICK": 13,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-06",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 1,
             "IMPRESSION": 226,
-            "SAVE": 0,
             "PIN_CLICK": 13,
-            "OUTBOUND_CLICK": 1
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-07",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 466,
-            "SAVE": 0,
             "PIN_CLICK": 14,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-08",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 475,
-            "SAVE": 2,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 2
           }
         },
         {
           "date": "2026-12-09",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 502,
-            "SAVE": 0,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-10",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 461,
-            "SAVE": 0,
             "PIN_CLICK": 21,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-11",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 463,
-            "SAVE": 1,
             "PIN_CLICK": 14,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 1
           }
         },
         {
           "date": "2026-12-12",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 369,
-            "SAVE": 2,
             "PIN_CLICK": 13,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 2
           }
         },
         {
           "date": "2026-12-13",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 235,
-            "SAVE": 0,
             "PIN_CLICK": 14,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-14",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 435,
-            "SAVE": 0,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-15",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 481,
-            "SAVE": 0,
             "PIN_CLICK": 18,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-16",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 1,
             "IMPRESSION": 478,
-            "SAVE": 0,
             "PIN_CLICK": 16,
-            "OUTBOUND_CLICK": 1
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-17",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 486,
-            "SAVE": 0,
             "PIN_CLICK": 19,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-18",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 420,
-            "SAVE": 0,
             "PIN_CLICK": 18,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-19",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 315,
-            "SAVE": 0,
             "PIN_CLICK": 17,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-20",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 269,
-            "SAVE": 0,
             "PIN_CLICK": 5,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-21",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 480,
-            "SAVE": 2,
             "PIN_CLICK": 15,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 2
           }
         },
         {
           "date": "2026-12-22",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 420,
-            "SAVE": 0,
             "PIN_CLICK": 17,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-23",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 352,
-            "SAVE": 0,
             "PIN_CLICK": 14,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-24",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 291,
-            "SAVE": 0,
             "PIN_CLICK": 13,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-25",
           "data_status": "READY",
           "metrics": {
+            "OUTBOUND_CLICK": 0,
             "IMPRESSION": 251,
-            "SAVE": 0,
             "PIN_CLICK": 5,
-            "OUTBOUND_CLICK": 0
+            "SAVE": 0
           }
         },
         {
           "date": "2026-12-26",
+          "data_status": "READY",
+          "metrics": {
+            "OUTBOUND_CLICK": 0,
+            "IMPRESSION": 273,
+            "PIN_CLICK": 10,
+            "SAVE": 0
+          }
+        },
+        {
+          "date": "2026-12-27",
           "data_status": "PROCESSING",
           "metrics": {
             "IMPRESSION": 0.0,
@@ -309,7 +309,7 @@
           }
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "data_status": "PROCESSING",
           "metrics": {
             "IMPRESSION": 0.0,
@@ -322,21 +322,21 @@
     }
   },
   "pinterest_summary": {
-    "IMPRESSION": 12203,
-    "SAVE": 10,
-    "PIN_CLICK": 439,
-    "OUTBOUND_CLICK": 2
+    "OUTBOUND_CLICK": 2,
+    "IMPRESSION": 11883,
+    "PIN_CLICK": 440,
+    "SAVE": 10
   },
   "pinterest_boards": [
     {
       "id": "1029635602248341063",
       "name": "Anti-Inflammatory Diet Tips",
-      "pin_count": 169
+      "pin_count": 171
     },
     {
       "id": "1029635602248341068",
       "name": "Before and After Transformations",
-      "pin_count": 148
+      "pin_count": 149
     },
     {
       "id": "1029635602248460175",
@@ -356,17 +356,17 @@
     {
       "id": "1029635602248341069",
       "name": "Energy Boosters for Women 40+",
-      "pin_count": 128
+      "pin_count": 130
     },
     {
       "id": "1029635602248341061",
       "name": "Fat Burning Foods & Drinks",
-      "pin_count": 126
+      "pin_count": 127
     },
     {
       "id": "1029635602248341064",
       "name": "High Protein Meals for Women",
-      "pin_count": 122
+      "pin_count": 123
     },
     {
       "id": "1029635602248341055",
@@ -376,7 +376,7 @@
     {
       "id": "1029635602248462146",
       "name": "Java Burn Coffee Ritual Recipes",
-      "pin_count": 69
+      "pin_count": 71
     },
     {
       "id": "1029635602248460178",
@@ -391,7 +391,7 @@
     {
       "id": "1029635602248341060",
       "name": "Metabolism Boost After 40",
-      "pin_count": 135
+      "pin_count": 137
     },
     {
       "id": "1029635602246765608",
@@ -416,28 +416,24 @@
     {
       "id": "1029635602248341071",
       "name": "Motivation & Mindset",
-      "pin_count": 158
+      "pin_count": 160
     },
     {
       "id": "1029635602248341070",
       "name": "Natural Supplements & Wellness",
-      "pin_count": 150
+      "pin_count": 152
     }
   ],
   "pinterest_boards_count": 19,
   "instagram_account": {
     "username": "weightlossusmindset",
-    "followers_count": 804,
-    "media_count": 887,
+    "followers_count": 802,
+    "media_count": 891,
     "biography": "\u2615 Simple morning habits for women 40+\nFree routine guide \u2b07\ufe0f (affiliate link on the page)",
     "website": "https://coffee.thehappy-healthy-life.com/",
     "id": "27645316161821605"
   },
   "instagram_reach_14d": [
-    {
-      "value": 0,
-      "end_time": "2026-12-14T08:00:00+0000"
-    },
     {
       "value": 1,
       "end_time": "2026-12-15T08:00:00+0000"
@@ -487,14 +483,46 @@
       "end_time": "2026-12-26T08:00:00+0000"
     },
     {
-      "value": 12,
+      "value": 35,
       "end_time": "2026-12-27T08:00:00+0000"
+    },
+    {
+      "value": 12,
+      "end_time": "2026-12-28T08:00:00+0000"
     }
   ],
   "instagram_profile_views_14d": [],
   "instagram_website_clicks_14d": [],
   "instagram_interactions_14d": [],
   "instagram_recent_media": [
+    {
+      "id": "18408967714202727",
+      "media_type": "VIDEO",
+      "timestamp": "2026-12-28T12:54:01+0000",
+      "like_count": 0,
+      "comments_count": 0
+    },
+    {
+      "id": "18065341196802232",
+      "media_type": "VIDEO",
+      "timestamp": "2026-12-28T05:05:40+0000",
+      "like_count": 0,
+      "comments_count": 0
+    },
+    {
+      "id": "18297016507293995",
+      "media_type": "VIDEO",
+      "timestamp": "2026-12-27T22:46:43+0000",
+      "like_count": 0,
+      "comments_count": 0
+    },
+    {
+      "id": "18120930392194542",
+      "media_type": "VIDEO",
+      "timestamp": "2026-12-27T19:30:12+0000",
+      "like_count": 0,
+      "comments_count": 0
+    },
     {
       "id": "18131730196901502",
       "media_type": "VIDEO",
@@ -641,44 +669,56 @@
       "timestamp": "2026-12-22T05:49:43+0000",
       "like_count": 0,
       "comments_count": 0
-    },
-    {
-      "id": "18142882360711224",
-      "media_type": "VIDEO",
-      "timestamp": "2026-12-22T01:12:21+0000",
-      "like_count": 0,
-      "comments_count": 0
-    },
-    {
-      "id": "18098924291194490",
-      "media_type": "VIDEO",
-      "timestamp": "2026-12-21T22:26:46+0000",
-      "like_count": 0,
-      "comments_count": 0
-    },
-    {
-      "id": "18156054244523113",
-      "media_type": "VIDEO",
-      "timestamp": "2026-12-21T11:37:32+0000",
-      "like_count": 0,
-      "comments_count": 0
-    },
-    {
-      "id": "18405810865167838",
-      "media_type": "VIDEO",
-      "timestamp": "2026-12-21T04:23:55+0000",
-      "like_count": 0,
-      "comments_count": 0
     }
   ],
   "instagram_media_insights": [
+    {
+      "id": "18408967714202727",
+      "type": "VIDEO",
+      "date": "2026-12-28",
+      "likes": 0,
+      "comments": 0,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0
+    },
+    {
+      "id": "18065341196802232",
+      "type": "VIDEO",
+      "date": "2026-12-28",
+      "likes": 0,
+      "comments": 0,
+      "reach": 13,
+      "saved": 0,
+      "shares": 0
+    },
+    {
+      "id": "18297016507293995",
+      "type": "VIDEO",
+      "date": "2026-12-27",
+      "likes": 0,
+      "comments": 0,
+      "reach": 9,
+      "saved": 0,
+      "shares": 0
+    },
+    {
+      "id": "18120930392194542",
+      "type": "VIDEO",
+      "date": "2026-12-27",
+      "likes": 0,
+      "comments": 0,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0
+    },
     {
       "id": "18131730196901502",
       "type": "VIDEO",
       "date": "2026-12-27",
       "likes": 0,
       "comments": 0,
-      "reach": 10,
+      "reach": 15,
       "saved": 0,
       "shares": 0
     },
@@ -688,7 +728,7 @@
       "date": "2026-12-27",
       "likes": 0,
       "comments": 0,
-      "reach": 14,
+      "reach": 17,
       "saved": 0,
       "shares": 0
     },
@@ -698,7 +738,7 @@
       "date": "2026-12-26",
       "likes": 0,
       "comments": 0,
-      "reach": 18,
+      "reach": 19,
       "saved": 0,
       "shares": 0
     },
@@ -708,7 +748,7 @@
       "date": "2026-12-26",
       "likes": 0,
       "comments": 0,
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0
     },
@@ -718,7 +758,7 @@
       "date": "2026-12-26",
       "likes": 0,
       "comments": 0,
-      "reach": 14,
+      "reach": 15,
       "saved": 0,
       "shares": 0
     },
@@ -728,7 +768,7 @@
       "date": "2026-12-25",
       "likes": 0,
       "comments": 0,
-      "reach": 33,
+      "reach": 34,
       "saved": 0,
       "shares": 0
     },
@@ -738,7 +778,7 @@
       "date": "2026-12-25",
       "likes": 0,
       "comments": 0,
-      "reach": 14,
+      "reach": 15,
       "saved": 0,
       "shares": 0
     },
@@ -748,7 +788,7 @@
       "date": "2026-12-25",
       "likes": 0,
       "comments": 1,
-      "reach": 12,
+      "reach": 13,
       "saved": 0,
       "shares": 0
     },
@@ -758,7 +798,7 @@
       "date": "2026-12-25",
       "likes": 0,
       "comments": 0,
-      "reach": 36,
+      "reach": 37,
       "saved": 0,
       "shares": 0
     },
@@ -768,7 +808,7 @@
       "date": "2026-12-24",
       "likes": 0,
       "comments": 0,
-      "reach": 13,
+      "reach": 14,
       "saved": 0,
       "shares": 0
     },
@@ -778,7 +818,7 @@
       "date": "2026-12-24",
       "likes": 0,
       "comments": 0,
-      "reach": 9,
+      "reach": 10,
       "saved": 0,
       "shares": 0
     },
@@ -831,47 +871,7 @@
       "reach": 9,
       "saved": 0,
       "shares": 0
-    },
-    {
-      "id": "18461826064192329",
-      "type": "VIDEO",
-      "date": "2026-12-23",
-      "likes": 0,
-      "comments": 0,
-      "reach": 10,
-      "saved": 0,
-      "shares": 0
-    },
-    {
-      "id": "17920168002487839",
-      "type": "VIDEO",
-      "date": "2026-12-22",
-      "likes": 0,
-      "comments": 0,
-      "reach": 21,
-      "saved": 0,
-      "shares": 0
-    },
-    {
-      "id": "18025997957956637",
-      "type": "VIDEO",
-      "date": "2026-12-22",
-      "likes": 0,
-      "comments": 0,
-      "reach": 42,
-      "saved": 0,
-      "shares": 0
-    },
-    {
-      "id": "17946660336383440",
-      "type": "VIDEO",
-      "date": "2026-12-22",
-      "likes": 0,
-      "comments": 0,
-      "reach": 10,
-      "saved": 0,
-      "shares": 0
     }
   ],
-  "generated_at": "2026-12-27T15:00:18.105783+00:00"
+  "generated_at": "2026-12-28T18:28:00.230411+00:00"
 }
