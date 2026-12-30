@@ -5763,3 +5763,21 @@
 [2026-12-29 15:42 UTC]   [3] OK VIDEO/STANDARD [Metabolism Boosting Drinks Women Over 40]
 [2026-12-29 15:42 UTC] === Done: 3 published | 0 errors ===
 [2026-12-29 22:00 UTC] Both slots for 2026-12-29 already published — skip
+[2026-12-30 14:50 UTC] UTC 14h50 → next slot: 08h
+[2026-12-30 14:50 UTC] === Pinterest Publisher 2026-12-30 08h (6 pins/day mode) ===
+[2026-12-30 14:50 UTC]   [1] OK [Weight Loss Transformation]: Plan Tomorrow's Breakfast Tonight
+[2026-12-30 14:50 UTC]   [2] OK [Hormonal Belly Fat Tips]: Healthy Snack Swaps: Fruit and a Handful of Nuts
+[2026-12-30 14:50 UTC]   [3] VIDEO PIN [Menopause Weight Loss Tips]
+[2026-12-30 14:50 UTC]     → searching Pexels video (real person): 'woman sitting coffee cup morning light'
+[2026-12-30 14:50 UTC]     → downloading Pexels video...
+[2026-12-30 14:50 UTC]     → downloaded 9500KB
+[2026-12-30 14:50 UTC]     → voiceover: A simple morning routine: water, protein, coffee and a short...
+[2026-12-30 14:50 UTC]     → voiceover OK: 69KB
+[2026-12-30 14:50 UTC]     → ffmpeg 3-track OK: 6.6MB
+[2026-12-30 14:50 UTC]     → using mixed video (voiceover + music)
+[2026-12-30 14:50 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-30 14:50 UTC]     → uploading video (media_id=4167803619468404736, url=yes)…
+[2026-12-30 14:50 UTC]     → waiting for Pinterest to process video…
+[2026-12-30 14:52 UTC]     → VIDEO PIN OK (media_id=4167803619468404736)
+[2026-12-30 14:52 UTC]   [3] OK VIDEO/STANDARD [Menopause Weight Loss Tips]
+[2026-12-30 14:52 UTC] === Done: 3 published | 0 errors ===
