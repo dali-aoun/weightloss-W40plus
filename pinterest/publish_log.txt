@@ -5799,3 +5799,21 @@
 [2026-12-30 21:49 UTC]     → VIDEO PIN OK (media_id=4168645363366659008)
 [2026-12-30 21:49 UTC]   [3] OK VIDEO/STANDARD [Weight Loss for Women Over 40]
 [2026-12-30 21:49 UTC] === Done: 3 published | 0 errors ===
+[2026-12-31 14:59 UTC] UTC 14h59 → next slot: 08h
+[2026-12-31 14:59 UTC] === Pinterest Publisher 2026-12-31 08h (6 pins/day mode) ===
+[2026-12-31 14:59 UTC]   [1] OK [Metabolism Boost After 40]: Habit Stacking: Link Your Walk to Your Coffee
+[2026-12-31 15:00 UTC]   [2] OK [Java Burn Coffee Ritual Recipes]: Simple Strength Exercises You Can Do at Home
+[2026-12-31 15:00 UTC]   [3] VIDEO PIN [Anti-Inflammatory Diet Tips]
+[2026-12-31 15:00 UTC]     → searching Pexels video (real person): 'mature woman morning routine coffee'
+[2026-12-31 15:00 UTC]     → downloading Pexels video...
+[2026-12-31 15:00 UTC]     → downloaded 22635KB
+[2026-12-31 15:00 UTC]     → voiceover: A ten minute walk after dinner. No gym. Easy to repeat every...
+[2026-12-31 15:00 UTC]     → voiceover OK: 69KB
+[2026-12-31 15:00 UTC]     → ffmpeg 3-track OK: 15.5MB
+[2026-12-31 15:00 UTC]     → using mixed video (voiceover + music)
+[2026-12-31 15:00 UTC]     → media register response keys: ['media_id', 'media_type', 'upload_url', 'upload_parameters']
+[2026-12-31 15:00 UTC]     → uploading video (media_id=4170723478728632320, url=yes)…
+[2026-12-31 15:00 UTC]     → waiting for Pinterest to process video…
+[2026-12-31 15:02 UTC]     → VIDEO PIN OK (media_id=4170723478728632320)
+[2026-12-31 15:02 UTC]   [3] OK VIDEO/STANDARD [Anti-Inflammatory Diet Tips]
+[2026-12-31 15:02 UTC] === Done: 3 published | 0 errors ===
